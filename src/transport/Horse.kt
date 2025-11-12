@@ -1,3 +1,5 @@
+package transport
+
 class Horse(name: String, speed: Int, capacity: Int) : Transport(name, speed, capacity) {
     override fun describe() {
         println("$name - благородный скакун, скорость: $speed, вместимость: $capacity персонажей")

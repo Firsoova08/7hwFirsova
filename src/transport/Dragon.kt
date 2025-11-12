@@ -1,3 +1,5 @@
+package transport
+
 class Dragon(name: String, speed: Int, capacity: Int) : Transport(name, speed, capacity) {
     override fun describe() {
         println("$name - могучее крылатое существо, скорость: $speed, вместимость: $capacity персонажей")

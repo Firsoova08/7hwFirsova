@@ -1,3 +1,5 @@
+package transport
+
 class Teleport(name: String, speed: Int, capacity: Int) : Transport(name, speed, capacity) {
     override fun describe() {
         println("$name - магическое средство передвижения, скорость: $speed, вместимость: $capacity персонажей")

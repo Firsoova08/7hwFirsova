@@ -1,3 +1,5 @@
+package transport
+
 open class Transport(
     val name: String,
     val speed: Int,

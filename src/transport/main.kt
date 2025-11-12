@@ -1,3 +1,10 @@
+package transport
+
+import transport.Boat
+import transport.Dragon
+import transport.Horse
+import transport.Teleport
+
 fun main(){
     //1
     val transports: List<Transport> = listOf(
